@@ -14,7 +14,8 @@
 	src.talked_sum += cost
 	return TRUE
 
-/mob/proc/say()
+/mob/proc/say(message, bubble_type, channel)
+	ck3_hook_say(src, message, channel)
 	return
 
 /mob/verb/whisper()
